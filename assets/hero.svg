@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Sean — I build AI agents, the browsers they drive, the cloud they run on, and the desktop apps people use.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111a33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c9cff"/>
+      <stop offset="0.5" stop-color="#4ee6c3"/>
+      <stop offset="1" stop-color="#ffb35c"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1e2a4a" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#4ee6c3" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#4ee6c3" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="type"><rect x="60" y="178" height="40" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite"
+        keyTimes="0;0.12;0.22;0.25;0.37;0.47;0.5;0.62;0.72;0.75;0.87;0.97;1"
+        values="0;760;760;0;760;760;0;760;760;0;760;760;0"/>
+    </rect></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
+      .mono{font-family:'Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace}
+      .p{opacity:0}
+      .p1{animation:show 16s infinite 0s}
+      .p2{animation:show 16s infinite 4s}
+      .p3{animation:show 16s infinite 8s}
+      .p4{animation:show 16s infinite 12s}
+      @keyframes show{0%{opacity:1}24.9%{opacity:1}25%{opacity:0}100%{opacity:0}}
+      .caret{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .node{animation:pulse 3s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+
+  <!-- 右侧：四个能力节点围绕 agent 的小网络 -->
+  <g transform="translate(960 150)">
+    <g stroke="#2b3b66" stroke-width="1.5" fill="none">
+      <path id="l1" d="M0 0 L-110 -70"/><path id="l2" d="M0 0 L110 -70"/>
+      <path id="l3" d="M0 0 L-110 70"/><path id="l4" d="M0 0 L110 70"/>
+    </g>
+    <g fill="#4ee6c3">
+      <circle r="3"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
+      <circle r="3" fill="#7c9cff"><animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
+      <circle r="3" fill="#ffb35c"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
+      <circle r="3" fill="#f78fb3"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
+    </g>
+    <circle r="34" fill="#0f1730" stroke="url(#accent)" stroke-width="2.5"/>
+    <text class="t" y="6" text-anchor="middle" font-size="17" font-weight="700" fill="#e8edff">agent</text>
+    <g class="t" font-size="13" font-weight="600" text-anchor="middle">
+      <g class="node"><rect x="-170" y="-92" width="120" height="30" rx="15" fill="#13203f" stroke="#4ee6c3"/><text x="-110" y="-72" fill="#4ee6c3">context</text></g>
+      <g class="node" style="animation-delay:.75s"><rect x="50" y="-92" width="120" height="30" rx="15" fill="#13203f" stroke="#7c9cff"/><text x="110" y="-72" fill="#7c9cff">browser</text></g>
+      <g class="node" style="animation-delay:1.5s"><rect x="-170" y="62" width="120" height="30" rx="15" fill="#13203f" stroke="#ffb35c"/><text x="-110" y="82" fill="#ffb35c">cloud · k8s</text></g>
+      <g class="node" style="animation-delay:2.25s"><rect x="50" y="62" width="120" height="30" rx="15" fill="#13203f" stroke="#f78fb3"/><text x="110" y="82" fill="#f78fb3">windows app</text></g>
+    </g>
+  </g>
+
+  <!-- 左侧：标题 + 轮播打字 -->
+  <text class="t" x="60" y="92" font-size="20" fill="#8fa3d6" letter-spacing="2">HI, I'M SEAN 👋</text>
+  <text class="t" x="60" y="146" font-size="44" font-weight="800" fill="url(#accent)">I build AI agents that ship.</text>
+
+  <g clip-path="url(#type)" class="mono" font-size="22">
+    <text class="p p1" x="60" y="206" fill="#4ee6c3">› agent engineering: context, compaction, tools</text>
+    <text class="p p2" x="60" y="206" fill="#7c9cff">› browser automation over CDP / Playwright</text>
+    <text class="p p3" x="60" y="206" fill="#ffb35c">› cloud: k3s, queues, sandboxes, load tests</text>
+    <text class="p p4" x="60" y="206" fill="#f78fb3">› Windows desktop apps with Electron</text>
+  </g>
+  <rect class="caret" x="60" y="184" width="3" height="28" fill="#e8edff" opacity="0.8">
+    <animate attributeName="x" dur="16s" repeatCount="indefinite"
+      keyTimes="0;0.12;0.22;0.25;0.37;0.47;0.5;0.62;0.72;0.75;0.87;0.97;1"
+      values="60;670;670;60;605;605;60;618;618;60;528;528;60"/>
+  </rect>
+
+  <text class="t" x="60" y="256" font-size="15" fill="#6f80ad">Measured, verified, written down: every optimisation ships with before / after numbers.</text>
+</svg>
