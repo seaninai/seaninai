@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Sean — I build AI agents, the browsers they drive, the cloud they run on, and the desktop apps people use.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Sean — I build cloud platforms for AI agents, plus the browser automation and Windows desktop apps around them.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1020"/>
@@ -66,18 +66,18 @@
 
   <!-- 左侧：标题 + 轮播打字 -->
   <text class="t" x="60" y="92" font-size="20" fill="#8fa3d6" letter-spacing="2">HI, I'M SEAN 👋</text>
-  <text class="t" x="60" y="146" font-size="44" font-weight="800" fill="url(#accent)">I build AI agents that ship.</text>
+  <text class="t" x="60" y="146" font-size="40" font-weight="800" fill="url(#accent)">I build cloud platforms for AI agents.</text>
 
   <g clip-path="url(#type)" class="mono" font-size="22">
-    <text class="p p1" x="60" y="206" fill="#4ee6c3">› agent engineering: context, compaction, tools</text>
-    <text class="p p2" x="60" y="206" fill="#7c9cff">› browser automation over CDP / Playwright</text>
-    <text class="p p3" x="60" y="206" fill="#ffb35c">› cloud: k3s, queues, sandboxes, load tests</text>
+    <text class="p p2" x="60" y="206" fill="#4ee6c3">› agent engineering: context, compaction, tools</text>
+    <text class="p p3" x="60" y="206" fill="#7c9cff">› browser automation over CDP / Playwright</text>
+    <text class="p p1" x="60" y="206" fill="#ffb35c">› cloud: k3s, queues, sandboxes, load tests</text>
     <text class="p p4" x="60" y="206" fill="#f78fb3">› Windows desktop apps with Electron</text>
   </g>
   <rect class="caret" x="60" y="184" width="3" height="28" fill="#e8edff" opacity="0.8">
     <animate attributeName="x" dur="16s" repeatCount="indefinite"
       keyTimes="0;0.12;0.22;0.25;0.37;0.47;0.5;0.62;0.72;0.75;0.87;0.97;1"
-      values="60;670;670;60;605;605;60;618;618;60;528;528;60"/>
+      values="60;618;618;60;670;670;60;605;605;60;528;528;60"/>
   </rect>
 
   <text class="t" x="60" y="256" font-size="15" fill="#6f80ad">Measured, verified, written down: every optimisation ships with before / after numbers.</text>

@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Hi, I'm Sean — I build AI agents that ship: agent engineering, browser automation, cloud on k3s, Windows desktop apps." width="100%">
+  <img src="assets/hero.svg" alt="Hi, I'm Sean — I build cloud platforms for AI agents: cloud on k3s, agent engineering, browser automation, Windows desktop apps." width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/capabilities.svg" alt="Four core skills: agent engineering (context, compaction, tools), browser automation (CDP, Playwright, real sessions), cloud engineering (k3s, queues, sandboxes, capacity) and Windows desktop apps (Electron)." width="100%">
+  <img src="assets/capabilities.svg" alt="Four core skills: cloud engineering (k3s, queues, sandbox pods, capacity), agent engineering (context, compaction, tools), browser automation (CDP, Playwright, real sessions) and Windows desktop apps (Electron)." width="100%">
 </p>
 
 ### 🧠 How one agent task runs
